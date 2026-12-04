@@ -72,7 +72,7 @@ const About = () => {
             <div className="timeline-item">
               <div className="timeline-header">
                 <span className="year">2022 - 2026</span>
-                <span className="score-badge">CGPA: 8.5</span>{" "}
+                <span className="score-badge">CGPA: 7.9</span>{" "}
                 {/* REPLACE THIS */}
               </div>
               <h4>B.Tech - AI & Data Science</h4>
