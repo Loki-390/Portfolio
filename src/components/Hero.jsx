@@ -28,9 +28,14 @@ const Hero = () => {
           <a href="/contact" className="btn-primary">
             <Mail size={18} /> Get in Touch
           </a>
-          <Link to="/Logesh Resume.pdf" className="btn-secondary">
+          <a
+            href="/Logesh Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-secondary"
+          >
             View Resume <FileText size={18} />
-          </Link>
+          </a>
         </div>
 
         {/* Social Icons */}
