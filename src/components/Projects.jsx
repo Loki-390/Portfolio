@@ -18,7 +18,7 @@ const Projects = () => {
       title: "Smart Health Surveillance",
       description: "IoT-based health monitoring system that tracks patient vitals and alerts doctors in real-time.",
       tech: ["Flutter", "Python Flask", "Firebase", "IoT"],
-      github: "https://github.com/Loki-390/Health-Surveillance-System-",
+      github: "",
       live: "https://demo.com",
       image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80"
     },

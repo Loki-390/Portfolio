@@ -52,7 +52,7 @@ const Hero = () => {
         <div className="image-wrapper">
           {/* Replace this URL with your actual photo */}
           <img
-            src="/Logesh1.jpg"   // 👈 Correct way to link files in public folder
+            src="/Logesh RoboNext.jpg"   // 👈 Correct way to link files in public folder
             alt="Logesh S"
             className="profile-img"
           />
